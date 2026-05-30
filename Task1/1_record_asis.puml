@@ -1,0 +1,17 @@
+```plantuml
+@startuml
+title DFD AS-IS - Запись пациента
+
+actor Patient
+actor Receptionist
+
+rectangle "Excel Journal Doctor" as Excel
+rectangle "Общий диск" as Storage
+
+Patient -> Receptionist : Запрос на запись
+Receptionist -> Excel : Ручной ввод записи
+Excel -> Storage : Сохранение файла
+
+@enduml
+```
+

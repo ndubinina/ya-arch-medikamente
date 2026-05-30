@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+title DFD AS-IS - Регистрация пациента
+
+actor Patient
+actor Receptionist
+
+rectangle "Patients Excel" as Excel
+rectangle "Общий диск" as Storage
+
+Patient -> Receptionist : Передача ПДн\n(ФИО, дата рождения, телефон, email, сканы документов, расширенная анкета)
+Receptionist -> Excel : Ручной ввод данных о пациенте
+Receptionist -> Storage : Ручное сохранение файлов пациента (сканы документов, расширенная анкета)
+Excel -> Storage : Сохранение excel-файла Patients
+
+@enduml
+```
+

@@ -1,0 +1,40 @@
+```plantuml
+@startuml
+!include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Container.puml
+
+title C2 - Data Classification Engine для аналитического контура
+
+Person(analyst, "BI/ML Analyst", "Использует аналитические данные")
+
+System_Boundary(medicamente, "Medicamente Platform") {
+    Container(crm, "Patient service", "Java", "Управление пациентами")
+    ContainerDb(crm_db, "Patient DB", "PostgreSQL", "Хранит информацию о клиентах")
+    Container(emr, "Medical service", "Java", "Медицинские карты и приемы")
+    ContainerDb(emr_db, "Medical DB", "PostgreSQL", "Хранит информацию с медицинских приемах")
+    Container(payment, "Payment Service", "Java", "Обработка платежей")
+    ContainerDb(payment_db, "Payment DB", "PostgreSQL", "Хранит информацию о платежах")
+    Container(kafka, "Kafka", "Event Streaming", "Обмен событиями")
+    Container(atlas, "Apache Atlas", "Metadata Catalog", "Хранение тегов, классификаций и Data Lineage")
+    Container(classifier, "Data Classification Engine", "Java",  "Автоматическая классификация данных и определение уровня конфиденциальности, обезличивание данных на основании тегов")
+    ContainerDb(raw, "Raw Zone", "Data Lake", "Исходные данные, доступ ограничен")
+    ContainerDb(curated, "Curated Zone", "Data Lake", "Обезличенные данные для аналитики")
+    Container(bi, "BI / ML / AI Services", "Analytics", "Аналитика и машинное обучение")
+}
+
+Rel(crm, crm_db, "read/update")
+Rel(emr, emr_db, "read/update")
+Rel(payment, payment_db, "read/update")
+
+Rel(crm_db, kafka, "Events CDC")
+Rel(emr_db, kafka, "Events CDC")
+Rel(payment_db, kafka, "Events CDC")
+
+Rel(classifier, kafka, "Читает данные")
+Rel(classifier, atlas, "Получает метаданные с тегами")
+Rel(classifier, raw, "Сохраняет исходные данные")
+Rel(classifier, curated, "Сохраняет классифицированные, обезличенные данные")
+Rel(bi, curated, "Читает данные")
+Rel(analyst, bi, "Использует аналитику")
+
+@enduml
+```

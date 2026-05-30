@@ -1,0 +1,19 @@
+```plantuml
+@startuml
+title DFD AS-IS - Обработка платежей
+
+actor Patient
+actor Cashier
+actor Bookkeeper
+
+rectangle "Excel Payments" as Excel
+rectangle "KKM" as KKM
+rectangle "1C Бухгалтерия предприятия" as OneC
+
+Patient -> Cashier : Оплата услуг (данные о транзакции)
+Cashier -> KKM : Принятие оплаты (данные о транзакции)
+KKM -> OneC : Данные о транзакции
+Bookkeeper -> OneC : Процессинг платежей
+
+@enduml
+```

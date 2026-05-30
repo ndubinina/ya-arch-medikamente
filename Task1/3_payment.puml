@@ -1,0 +1,37 @@
+```plantuml
+@startuml
+title DFD TO-BE - Обработка платежей
+
+actor Patient
+actor Cashier
+actor Bookkeeper
+
+rectangle "Payment Service" as Payment
+rectangle "1C Бухгалтерия предприятия" as OneC
+rectangle "API Gateway" as Gateway
+rectangle "Keycloak" as Keycloak
+rectangle "PostgreSQL" as DB
+rectangle "Система аудита" as Audit
+rectangle "Prometheus" as Monitoring
+
+Patient -> Cashier : Оплата услуг (данные о транзакции)
+Cashier -> Keycloak : Авторизация
+Keycloak --> Cashier : Access Token
+Cashier -> Gateway : TLS 1.3
+Gateway -> Payment : Данные о транзакции
+Payment -> OneC : Автоматизированная интеграция
+Payment -> DB : Хранение транзакций
+Payment -> Audit : Audit Log
+Payment -> Monitoring : Метрики
+Bookkeeper -> OneC : Процессинг платежей
+Bookkeeper -> Keycloak : Авторизация
+Keycloak --> Bookkeeper : Access Token
+
+note right of Gateway
+- API security
+- TLS 1.3
+- централизованный контроль
+end note
+
+@enduml
+```

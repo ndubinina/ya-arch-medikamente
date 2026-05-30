@@ -1,0 +1,39 @@
+```plantuml
+@startuml
+title DFD TO-BE - Запись пациента
+
+actor Patient
+actor Receptionist
+
+rectangle "Appointment Service" as Appointment
+rectangle "API Gateway" as Gateway
+rectangle "PostgreSQL" as DB
+rectangle "Keycloak" as Keycloak
+rectangle "Ситема Аудита" as Audit
+rectangle "Prometheus" as Monitoring
+
+Patient -> Receptionist : Запрос на запись
+Receptionist -> Keycloak : Авторизация
+Keycloak --> Receptionist : Access Token
+Receptionist -> Gateway : TLS 1.3
+Gateway -> Appointment : API Request
+Appointment -> DB : Создание записи
+Appointment -> Audit : Audit Log
+Appointment -> Monitoring : Метрики
+
+note right of Gateway
+- централизованный контроль API с контролем доступов
+end note
+
+note right of Keycloak
+- RBAC/ABAC
+- least privilege
+- централизованное IAM
+end note
+
+note right of DB
+- AES-256 encryption
+end note
+
+@enduml
+```
