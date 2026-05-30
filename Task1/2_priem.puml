@@ -1,0 +1,35 @@
+```plantuml id="m2l9eu"
+@startuml
+title DFD TO-BE - Медицинский прием
+
+actor Patient
+actor Doctor
+
+rectangle "Medical Service" as Medical
+rectangle "PostgreSQL" as DB
+rectangle "Диск" as Storage
+rectangle "Keycloak" as Keycloak
+rectangle "Система аудита" as Audit
+rectangle "Prometheus" as Monitoring
+
+Patient -> Doctor : Жалобы и мед.данные, результаты анализов
+Doctor -> Keycloak : Авторизация
+Keycloak --> Doctor : Access Token
+Doctor -> Medical : TLS 1.3
+Medical -> DB : Хранение медданных
+Medical -> Storage : Хранение документов
+Medical -> Audit : Аудит доступа
+Medical -> Monitoring : Метрики и логи
+
+note right of DB
+- AES-256 encrypt
+end note
+
+note right of Storage
+- запрещен прямой доступ
+- сегментация доступа (NFS ACL + SELinux)
+- запрет копирования
+end note
+
+@enduml
+```

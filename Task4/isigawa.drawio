@@ -1,0 +1,163 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram id="ishikawa-diagram" name="Диаграмма Исикавы">
+    <mxGraphModel dx="786" dy="631" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="spine" edge="1" parent="1" style="endArrow=block;html=1;strokeWidth=3;endSize=10;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="400" as="sourcePoint" />
+            <mxPoint x="900" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="problem" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" value="Узкие места при миграции" vertex="1">
+          <mxGeometry height="100" width="160" x="900" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="cat1_line" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="400" as="sourcePoint" />
+            <mxPoint x="350" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat1_text" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Люди" vertex="1">
+          <mxGeometry height="30" width="120" x="290" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cat2_line" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="400" as="sourcePoint" />
+            <mxPoint x="600" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat2_text" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Технологии" vertex="1">
+          <mxGeometry height="30" width="120" x="540" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="cat4_line" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="400" as="sourcePoint" />
+            <mxPoint x="350" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat4_text" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Инфраструктура" vertex="1">
+          <mxGeometry height="30" width="140" x="290" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="cat5_line" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="720" y="400" as="sourcePoint" />
+            <mxPoint x="600" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cat5_text" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;" value="Процессы" vertex="1">
+          <mxGeometry height="30" width="150" x="540" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="cause1" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="210" y="240" as="sourcePoint" />
+            <mxPoint x="370" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cause1_text" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Недостаток опыта микросервисов" vertex="1">
+          <mxGeometry height="20" width="110" x="240" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-1" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="280" as="sourcePoint" />
+            <mxPoint x="390" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-2" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Недостаток DevOps компетенций" vertex="1">
+          <mxGeometry height="20" width="110" x="260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-3" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="320" as="sourcePoint" />
+            <mxPoint x="420" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-4" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Большой объем работ для свеженабранной команды" vertex="1">
+          <mxGeometry height="20" width="110" x="290" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-5" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280" y="360" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-6" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Перестройка процессов и переобучение" vertex="1">
+          <mxGeometry height="20" width="110" x="310" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-7" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="435" as="sourcePoint" />
+            <mxPoint x="690" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-8" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Нет CI/CD и автотестов" vertex="1">
+          <mxGeometry height="20" width="130" x="560" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-9" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="475" as="sourcePoint" />
+            <mxPoint x="410" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-10" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Нет мониторинга и аудита" vertex="1">
+          <mxGeometry height="20" width="130" x="280" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-11" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="515" as="sourcePoint" />
+            <mxPoint x="640" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-12" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="много ручных процессов" vertex="1">
+          <mxGeometry height="20" width="130" x="510" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-13" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="520" y="365" as="sourcePoint" />
+            <mxPoint x="690" y="365" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-14" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Много файловых режимов - Excel как источник данных" vertex="1">
+          <mxGeometry height="20" width="140" x="550" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-15" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="500" y="335" as="sourcePoint" />
+            <mxPoint x="670" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-16" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Отсутствие API и контролей доступов" vertex="1">
+          <mxGeometry height="20" width="170" x="500" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-17" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Низкое качество данных" vertex="1">
+          <mxGeometry height="20" width="170" x="480" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-18" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="290" as="sourcePoint" />
+            <mxPoint x="650" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-19" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="555" as="sourcePoint" />
+            <mxPoint x="370" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-20" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Отсутствие отказоустойчивости" vertex="1">
+          <mxGeometry height="20" width="130" x="240" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-21" edge="1" parent="1" style="endArrow=block;html=1;endSize=6;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="245" as="sourcePoint" />
+            <mxPoint x="610" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xU1BSooiFme9L9yIE4Uu-22" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;" value="Проблемы масштабирования при росте нагрузки" vertex="1">
+          <mxGeometry height="20" width="130" x="470" y="210" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

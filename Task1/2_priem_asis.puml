@@ -1,0 +1,18 @@
+```plantuml
+@startuml
+title DFD AS-IS - Медицинский прием
+
+actor Patient
+actor Doctor
+
+rectangle "Excel Files" as Excel
+rectangle "PDF/JPG Documents" as Docs
+rectangle "Общий диск" as Storage
+
+Patient -> Doctor : Жалобы и мед.данные, результаты анализов
+Doctor -> Excel : Запись истории болезни
+Doctor -> Storage : Сохранение сканов документов
+Excel -> Storage : Сохранение excel-файла
+
+@enduml
+```

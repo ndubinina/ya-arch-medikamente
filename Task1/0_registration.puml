@@ -1,0 +1,42 @@
+```plantuml
+@startuml
+title DFD TO-BE - Регистрация пациента
+
+actor Patient
+actor Receptionist
+
+rectangle "API Gateway" as Gateway
+rectangle "Registration Service" as Registration
+rectangle "PostgreSQL" as DB
+rectangle "Диск" as Storage
+rectangle "Keycloak" as Keycloak
+rectangle "Ситема Аудита" as Audit
+rectangle "Prometheus" as Monitoring
+
+Patient -> Receptionist : Передача ПДн\n(ФИО, дата рождения, телефон, email, сканы документов, расширенная анкета)
+Receptionist -> Keycloak : Авторизация
+Keycloak --> Receptionist : Access Token
+Receptionist -> Gateway : TLS 1.3\nСоздание пациента
+Gateway -> Registration : Создание пациента
+Registration -> DB : Шифрованное хранение ПДн
+Registration -> Storage : Сохранение документов
+Registration -> Audit : Аудит действий
+Registration -> Monitoring : Метрики и логи
+
+note right of Keycloak
+- RBAC/ABAC
+- least privilege
+- централизованное IAM
+end note
+
+note right of DB
+- AES-256 encryption
+end note
+
+note right of Storage
+- запрещен прямой доступ
+- сегментация доступа (NFS ACL + SELinux)
+end note
+
+@enduml
+```
